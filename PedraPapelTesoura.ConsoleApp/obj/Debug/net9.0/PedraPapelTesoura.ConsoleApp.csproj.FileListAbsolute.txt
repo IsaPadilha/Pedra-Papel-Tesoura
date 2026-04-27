@@ -1,0 +1,14 @@
+C:\Academia C#\PedraPapelTesoura\PedraPapelTesoura.ConsoleApp\bin\Debug\net9.0\PedraPapelTesoura.ConsoleApp.exe
+C:\Academia C#\PedraPapelTesoura\PedraPapelTesoura.ConsoleApp\bin\Debug\net9.0\PedraPapelTesoura.ConsoleApp.deps.json
+C:\Academia C#\PedraPapelTesoura\PedraPapelTesoura.ConsoleApp\bin\Debug\net9.0\PedraPapelTesoura.ConsoleApp.runtimeconfig.json
+C:\Academia C#\PedraPapelTesoura\PedraPapelTesoura.ConsoleApp\bin\Debug\net9.0\PedraPapelTesoura.ConsoleApp.dll
+C:\Academia C#\PedraPapelTesoura\PedraPapelTesoura.ConsoleApp\bin\Debug\net9.0\PedraPapelTesoura.ConsoleApp.pdb
+C:\Academia C#\PedraPapelTesoura\PedraPapelTesoura.ConsoleApp\obj\Debug\net9.0\PedraPapelTesoura.ConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Academia C#\PedraPapelTesoura\PedraPapelTesoura.ConsoleApp\obj\Debug\net9.0\PedraPapelTesoura.ConsoleApp.AssemblyInfoInputs.cache
+C:\Academia C#\PedraPapelTesoura\PedraPapelTesoura.ConsoleApp\obj\Debug\net9.0\PedraPapelTesoura.ConsoleApp.AssemblyInfo.cs
+C:\Academia C#\PedraPapelTesoura\PedraPapelTesoura.ConsoleApp\obj\Debug\net9.0\PedraPapelTesoura.ConsoleApp.csproj.CoreCompileInputs.cache
+C:\Academia C#\PedraPapelTesoura\PedraPapelTesoura.ConsoleApp\obj\Debug\net9.0\PedraPapelTesoura.ConsoleApp.dll
+C:\Academia C#\PedraPapelTesoura\PedraPapelTesoura.ConsoleApp\obj\Debug\net9.0\refint\PedraPapelTesoura.ConsoleApp.dll
+C:\Academia C#\PedraPapelTesoura\PedraPapelTesoura.ConsoleApp\obj\Debug\net9.0\PedraPapelTesoura.ConsoleApp.pdb
+C:\Academia C#\PedraPapelTesoura\PedraPapelTesoura.ConsoleApp\obj\Debug\net9.0\PedraPapelTesoura.ConsoleApp.genruntimeconfig.cache
+C:\Academia C#\PedraPapelTesoura\PedraPapelTesoura.ConsoleApp\obj\Debug\net9.0\ref\PedraPapelTesoura.ConsoleApp.dll
