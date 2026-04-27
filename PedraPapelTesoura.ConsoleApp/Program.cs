@@ -1,94 +1,131 @@
 ﻿using System.Runtime.CompilerServices;
 using System.Security.Cryptography;
 
-const int ESCOLHA_PEDRA = 1;
-const int ESCOLHA_PAPEL = 2;
-const int ESCOLHA_TESOURA = 3;
-
-while (true)
+class Program
 {
-    int jogadorEscolha;
-
-    do
+    static void Main()
     {
-        Console.Clear();
-        Console.WriteLine("--------------------------");
-        Console.WriteLine("Pedra, Papel, Tesoura");
-        Console.WriteLine("--------------------------");
-        Console.WriteLine("1- Pedra");
-        Console.WriteLine("2- Papel");
-        Console.WriteLine("3- Tesoura");
-        Console.WriteLine("--------------------------");
 
-        Console.WriteLine("Digite uma opção válida: ");
-        string? strEscolherJogador = Console.ReadLine();
-
-        if (strEscolherJogador != "1" || strEscolherJogador != "2" || strEscolherJogador != "3")
+        while (true)
         {
-            jogadorEscolha = Convert.ToInt32(strEscolherJogador);
-            break;
-        }
+            int jogadorEscolha = ObterEscolhaJogador();
 
-    } while (true);
+            int computadorEscolha = ObterEscolhaComputador();
 
-    int computadorEscolha = RandomNumberGenerator.GetInt32(1, 4);
+            CompararEscolhas(jogadorEscolha, computadorEscolha);
 
-    if (jogadorEscolha == computadorEscolha)
-    {
-        Console.WriteLine("Empatou!");
-    }
+            Console.WriteLine("Deseja continuar? (s/N)");
+            string? opcaoContinuar = Console.ReadLine()?.ToUpper();
 
-    else if (jogadorEscolha == ESCOLHA_PEDRA)
-    {
-        Console.Write("Pedra vs ");
-
-        if (computadorEscolha == ESCOLHA_PAPEL)
-        {
-            Console.WriteLine("Papel");
-            Console.WriteLine("O computador venceu!");
-        }
-        else if (computadorEscolha == ESCOLHA_TESOURA)
-        {
-            Console.WriteLine("Tesoura");
-            Console.WriteLine("Parabéns! Você venceu!");
+            if (opcaoContinuar != "S")
+                break;
         }
     }
 
-    else if (jogadorEscolha == ESCOLHA_PAPEL)
+    static int ObterEscolhaJogador()
     {
-        Console.Write("Papel vs ");
+        int jogadorEscolha;
 
-        if (computadorEscolha == ESCOLHA_TESOURA)
+        do
         {
-            Console.WriteLine("Tesoura");
-            Console.WriteLine("O computador venceu!");
+            Console.Clear();
+            Console.WriteLine("--------------------------");
+            Console.WriteLine("Pedra, Papel, Tesoura");
+            Console.WriteLine("--------------------------");
+            Console.WriteLine("1- Pedra");
+            Console.WriteLine("2- Papel");
+            Console.WriteLine("3- Tesoura");
+            Console.WriteLine("--------------------------");
+
+            Console.Write("Digite uma opção válida: ");
+            string? strEscolherJogador = Console.ReadLine();
+
+            if (strEscolherJogador != "1" || strEscolherJogador != "2" || strEscolherJogador != "3")
+            {
+                jogadorEscolha = Convert.ToInt32(strEscolherJogador);
+                break;
+            }
+
+        } while (true);
+
+        return jogadorEscolha;
+    }
+
+    static int ObterEscolhaComputador()
+    {
+        int escolhaComputador = RandomNumberGenerator.GetInt32(1, 4);
+        return escolhaComputador;
+    }
+    static void CompararEscolhas(int jogadorEscolha, int computadorEscolha)
+    {
+        const int ESCOLHA_PEDRA = 1;
+        const int ESCOLHA_PAPEL = 2;
+        const int ESCOLHA_TESOURA = 3;
+
+        if (jogadorEscolha == computadorEscolha)
+        {
+            Console.WriteLine("--------------------------");
+            Console.WriteLine("Empatou!");
+            Console.WriteLine("--------------------------");
         }
-        else if (computadorEscolha == ESCOLHA_PEDRA)
+
+        else if (jogadorEscolha == ESCOLHA_PEDRA)
         {
-            Console.WriteLine("Pedra");
-            Console.WriteLine("Parabéns! Você venceu!");
+            Console.WriteLine("--------------------------");
+            Console.Write("Pedra vs ");
+
+            if (computadorEscolha == ESCOLHA_PAPEL)
+            {
+                Console.WriteLine("Papel");
+                Console.WriteLine("O computador venceu!");
+                Console.WriteLine("--------------------------");
+            }
+            else if (computadorEscolha == ESCOLHA_TESOURA)
+            {
+                Console.WriteLine("Tesoura");
+                Console.WriteLine("Parabéns! Você venceu!");
+                Console.WriteLine("--------------------------");
+            }
+        }
+
+        else if (jogadorEscolha == ESCOLHA_PAPEL)
+        {
+            Console.WriteLine("--------------------------");
+            Console.Write("Papel vs ");
+
+            if (computadorEscolha == ESCOLHA_TESOURA)
+            {
+                Console.WriteLine("Tesoura");
+                Console.WriteLine("O computador venceu!");
+                Console.WriteLine("--------------------------");
+            }
+            else if (computadorEscolha == ESCOLHA_PEDRA)
+            {
+                Console.WriteLine("Pedra");
+                Console.WriteLine("Parabéns! Você venceu!");
+                Console.WriteLine("--------------------------");
+            }
+        }
+
+        else if (jogadorEscolha == ESCOLHA_TESOURA)
+        {
+            Console.WriteLine("--------------------------");
+            Console.Write("Tesoura vs ");
+
+            if (computadorEscolha == ESCOLHA_PEDRA)
+            {
+                Console.WriteLine("Pedra");
+                Console.WriteLine("O computador venceu!");
+                Console.WriteLine("--------------------------");
+            }
+            else if (computadorEscolha == ESCOLHA_PAPEL)
+            {
+                Console.WriteLine("Papel");
+                Console.WriteLine("Parabéns! Você venceu!");
+                Console.WriteLine("--------------------------");
+            }
         }
     }
 
-    else if (jogadorEscolha == ESCOLHA_TESOURA)
-    {
-        Console.Write("Tesoura vs ");
-
-        if (computadorEscolha == ESCOLHA_PEDRA)
-        {
-            Console.WriteLine("Pedra");
-            Console.WriteLine("O computador venceu!");
-        }
-        else if (computadorEscolha == ESCOLHA_PAPEL)
-        {
-            Console.WriteLine("Papel");
-            Console.WriteLine("Parabéns! Você venceu!");
-        }
-    }
-
-    Console.WriteLine("Deseja continuar? (s/N)");
-    string? opcaoContinuar = Console.ReadLine()?.ToUpper();
-
-    if (opcaoContinuar != "S")
-        break;
 }
+

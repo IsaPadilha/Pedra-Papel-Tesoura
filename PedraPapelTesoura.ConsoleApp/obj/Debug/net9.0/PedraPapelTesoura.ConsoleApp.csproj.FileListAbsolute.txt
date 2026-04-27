@@ -12,3 +12,4 @@ C:\Academia C#\PedraPapelTesoura\PedraPapelTesoura.ConsoleApp\obj\Debug\net9.0\r
 C:\Academia C#\PedraPapelTesoura\PedraPapelTesoura.ConsoleApp\obj\Debug\net9.0\PedraPapelTesoura.ConsoleApp.pdb
 C:\Academia C#\PedraPapelTesoura\PedraPapelTesoura.ConsoleApp\obj\Debug\net9.0\PedraPapelTesoura.ConsoleApp.genruntimeconfig.cache
 C:\Academia C#\PedraPapelTesoura\PedraPapelTesoura.ConsoleApp\obj\Debug\net9.0\ref\PedraPapelTesoura.ConsoleApp.dll
+C:\Academia C#\PedraPapelTesoura\PedraPapelTesoura.ConsoleApp\obj\Debug\net9.0\PedraPapelTesoura.ConsoleApp.sourcelink.json
