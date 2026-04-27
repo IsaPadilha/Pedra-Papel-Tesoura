@@ -1,9 +1,10 @@
 ﻿using System.Runtime.CompilerServices;
+using System.Security.Cryptography;
 
 const int ESCOLHA_PEDRA = 1;
 const int ESCOLHA_PAPEL = 2;
 const int ESCOLHA_TESOURA = 3;
-int escolherJogador;
+int jogadorEscolha;
 
 do
 {
@@ -21,12 +22,67 @@ do
 
     if (strEscolherJogador != "1" || strEscolherJogador != "2" || strEscolherJogador != "3")
     {
-        escolherJogador = Convert.ToInt32(strEscolherJogador);
+        jogadorEscolha = Convert.ToInt32(strEscolherJogador);
         break;
     }
 
 } while (true);
 
-Console.WriteLine(escolherJogador);
+int computadorEscolha = RandomNumberGenerator.GetInt32(1, 4);
+
+if (jogadorEscolha == computadorEscolha)
+{
+    Console.WriteLine("Empatou!");
+}
+
+else if (jogadorEscolha == ESCOLHA_PEDRA)
+{
+    Console.Write("Pedra vs ");
+
+    if (computadorEscolha == ESCOLHA_PAPEL)
+    {
+        Console.WriteLine("Papel");
+        Console.WriteLine("O computador venceu!");
+    }
+    else if (computadorEscolha == ESCOLHA_TESOURA)
+    {
+        Console.WriteLine("Tesoura");
+        Console.WriteLine("Parabéns! Você venceu!");
+    }
+}
+
+else if (jogadorEscolha == ESCOLHA_PAPEL)
+{
+    Console.Write("Papel vs ");
+
+    if (computadorEscolha == ESCOLHA_TESOURA)
+    {
+        Console.WriteLine("Tesoura");
+        Console.WriteLine("O computador venceu!");
+    }
+    else if (computadorEscolha == ESCOLHA_PEDRA)
+    {
+        Console.WriteLine("Pedra");
+        Console.WriteLine("Parabéns! Você venceu!");
+    }
+}
+
+else if (jogadorEscolha == ESCOLHA_TESOURA)
+{
+    Console.Write("Tesoura vs ");
+
+    if (computadorEscolha == ESCOLHA_PEDRA)
+    {
+        Console.WriteLine("Pedra");
+        Console.WriteLine("O computador venceu!");
+    }
+    else if (computadorEscolha == ESCOLHA_PAPEL)
+    {
+        Console.WriteLine("Papel");
+        Console.WriteLine("Parabéns! Você venceu!");
+    }
+}
+
+Console.WriteLine("Digite ENTER para sair...");
 Console.ReadLine();
 
